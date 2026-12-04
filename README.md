@@ -22,3 +22,7 @@
 ## 4. GitHub 활동 요약
 - Branch 4개(develop, feature/saju, feature/zodiac, feature/navigation)
 - Issue 4개, Pull Request 4개
+
+## 5. 회고
+- 박서영
+- 김유림 : branch를 main으로 병합시키는 과정이 이해가 잘 가지 않아 어려웠음
